@@ -44,7 +44,7 @@ Go to the tab security, click on user and then "full access".
 ![Registry HEX](https://github.com/viper-666/ns-flash/blob/master/pictures/zugriff.jpg)
 
 ## Use the NS-Flash Tool to update your display
-First I made a subfolder named "nexion" under "C:\inetpub\wwwroot\" the I opened the ns.flash.jar and under 1 you choose the tft file what you want to flash and under 2 the directory in the "c:\inetpub\wwwroot" folder, in my case "c:\inetpub\wwwroot\nexion".
+First I made a subfolder named "nexion" under "C:\inetpub\wwwroot\" then I opened the ns.flash.jar and under 1 you choose the tft file what you want to flash and under 2 the directory in the "c:\inetpub\wwwroot" folder, in my case "c:\inetpub\wwwroot\nexion".
 
 ![NS.Flash Tool](https://github.com/viper-666/ns-flash/blob/master/pictures/ns_flash.jpg)
 
