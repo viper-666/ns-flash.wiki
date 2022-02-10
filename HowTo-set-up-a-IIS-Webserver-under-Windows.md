@@ -7,7 +7,9 @@ This tutorial is a step by step walk through so you have it easy to set it up.
 
 ## Aktivate the IIS Webserver
 Go to the search bar beside the Windows Startbutton and type "windows-feature" and choose Windows-features aktivation:
+
 ![Windows-Features](https://github.com/viper-666/ns-flash/blob/master/pictures/Windows_feature.jpg)
+
 Now you choose "Internetinformationservice and "Ok" to install the IIS Webserver.
 
 ![Activate Internetinformationservice](https://github.com/viper-666/ns-flash/blob/master/pictures/internetinformationsdienste.jpg)
