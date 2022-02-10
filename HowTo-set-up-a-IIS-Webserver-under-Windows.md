@@ -27,7 +27,7 @@ First you have to open the IIS Manager, for that type in the search field beside
 
 ![Activate browsing](https://github.com/viper-666/ns-flash/blob/master/pictures/iis_verzeichnis.jpg)
 
-2. We have to registry the .hex type what the ns-flash tool use. For that choose "MIME-Typ".
+2. We have to registry the .hex type what the ns-flash tool use. For that choose "MIME-Typ" and the add link (see red arrow in the picture).
 
 ![Registry HEX](https://github.com/viper-666/ns-flash/blob/master/pictures/iis_mime_hinzu.jpg)
 
