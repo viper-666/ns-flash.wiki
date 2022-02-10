@@ -2,7 +2,7 @@
 
 ## Why I need a webserver?
 To upload the tft file to your NS-Panel display you need a webserver who provides the needed files.
-Under Windows you con use the integrated IIS Webserver but the setup has some pitfalls.
+Under Windows you can use the integrated IIS Webserver but the setup has some pitfalls.
 This tutorial is a step by step walk through so you have it easy to set it up.
 
 ## Aktivate the IIS Webserver
